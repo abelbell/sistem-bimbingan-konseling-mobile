@@ -1,0 +1,45 @@
+name: bk_pengaduan
+description: "A new Flutter project for Sistem BK dan Pengaduan Siswa"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0 # SDK 3.9 sudah mendukung rentang ini
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # HTTP client
+  http: ^1.2.1
+
+  # State management
+  provider: ^6.1.2
+
+  # File picker - WAJIB UPGRADE ke versi 8+ untuk fix error 'Registrar'
+  file_picker: ^8.0.3
+
+  # Image picker
+  image_picker: ^1.1.2
+
+  # Date & time picker - Perhatian: flutter_datetime_picker sudah tidak diupdate.
+  # Sangat disarankan ganti ke flutter_datetime_picker_plus agar support Flutter terbaru.
+  flutter_datetime_picker_plus: ^2.1.0
+
+  # PDF Generation & Printing
+  pdf: ^3.10.8
+  printing: ^5.11.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
